@@ -4,12 +4,6 @@
   **Um projeto comunitário de recompilação de God of War: Ghost of Sparta para Windows.**
 </p>
 
-<p align="center">
-  ![Platform](https://img.shields.io/badge/Platform-Windows-blue)
-  ![Architecture](https://img.shields.io/badge/Architecture-x64-lightgrey)
-  ![Status](https://img.shields.io/badge/Status-Experimental-orange)
-  ![License](https://img.shields.io/badge/Project-Open%20Source-green)
-</p>
 
 ---
 
