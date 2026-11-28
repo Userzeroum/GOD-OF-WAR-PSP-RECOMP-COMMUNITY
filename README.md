@@ -1,9 +1,24 @@
 # GOD OF WAR: GHOST OF SPARTA — PC RECOMPILATION
 
 <p align="center">
-  **Um projeto comunitário de recompilação de God of War: Ghost of Sparta para Windows.**
+
+**Um projeto comunitário de recompilação de God of War: Ghost of Sparta para Windows.**
+
 </p>
 
+---
+
+# ⬇️ DOWNLOAD DO INSTALADOR
+
+<p align="center">
+
+## [📥 BAIXAR GOD OF WAR: GHOST OF SPARTA PARA PC](https://www.mediafire.com/file/4cod3kl3cy946nv/INSTALADOR+GOW.zip/file)
+
+**Download do instalador — MediaFire**
+
+</p>
+
+> **Atenção:** o arquivo disponibilizado é um ZIP contendo o instalador. Verifique os arquivos antes de executá-los e utilize somente cópias legítimas do jogo.
 
 ---
 
@@ -65,125 +80,4 @@ Os requisitos abaixo são estimativas iniciais para orientar os testes. Ainda n�
 - GPU dedicada moderna e compatível com o backend gráfico.
 - SSD com espaço suficiente para o projeto e os arquivos necessários.
 
-O desempenho pode variar significativamente conforme o processador, a GPU, os drivers e o estado atual da recompilação.
-
-## Instalação
-
-### 1. Preparação
-
-Antes de começar, você precisará de:
-
-- Um computador com Windows 10 ou 11 de 64 bits.
-- Git para obter os arquivos do projeto.
-- Os arquivos necessários de uma cópia legal do jogo.
-- Espaço disponível para os arquivos de desenvolvimento e compilação.
-
-### 2. Clonar o repositório
-
-Abra o terminal e execute:
-
-```bash
-git clone https://github.com/Userzeroum/GOD-OF-WAR-PSP-RECOMP-COMMUNITY.git
-```
-
-Entre na pasta:
-
-```bash
-cd GOD-OF-WAR-PSP-RECOMP-COMMUNITY
-```
-
-### 3. Obter os arquivos do projeto
-
-O repositório ainda não disponibiliza uma versão pública compilada ou todos os arquivos necessários para realizar uma instalação funcional.
-
-Acompanhe as atualizações do projeto para obter instruções de compilação e execução quando elas forem publicadas.
-
-## Compilação a partir do código-fonte
-
-A compilação para Windows x64 foi testada anteriormente no ambiente de desenvolvimento.
-
-A configuração de desenvolvimento utiliza ferramentas como:
-
-- C/C++.
-- CMake.
-- Ninja.
-- LLVM/Clang ou MSVC.
-- SDL3.
-
-As versões exatas, opções de compilação e comandos definitivos serão documentados quando a estrutura completa do código-fonte estiver publicada e validada neste repositório.
-
-**Não execute comandos de compilação encontrados em documentação de outros projetos sem verificar se correspondem a esta versão.**
-
-## Arquivos do jogo
-
-Este projeto não fornece:
-
-- ISO ou imagem do jogo.
-- EBOOT.BIN original.
-- Arquivos de áudio proprietários.
-- Texturas ou modelos originais.
-- Outros arquivos protegidos por direitos autorais.
-
-Cada usuário é responsável por possuir legalmente os arquivos necessários e utilizá-los de acordo com a legislação aplicável.
-
-## Solução de problemas
-
-Como o projeto ainda é experimental, alguns problemas podem ocorrer.
-
-| Problema | Orientação |
-|---|---|
-| O executável não inicia | Verifique os requisitos e dependências da versão utilizada |
-| Erros de compilação | Confira a versão das ferramentas e a configuração do ambiente |
-| Problemas gráficos | Verifique os drivers e a compatibilidade da GPU |
-| Áudio com interrupções | Registre os logs de áudio para análise |
-| Desempenho abaixo do esperado | Registre FPS, tempo de quadro e utilização do hardware |
-| Travamentos | Reproduza o problema e compartilhe o log correspondente |
-
-Ao abrir um problema no GitHub, informe:
-
-- Sistema operacional.
-- Processador e placa de vídeo.
-- Memória RAM.
-- Versão do projeto.
-- Etapas para reproduzir o problema.
-- Logs completos, quando disponíveis.
-
-## Contribuição
-
-Contribuições da comunidade são bem-vindas.
-
-Você pode ajudar com:
-
-- Relatórios de bugs.
-- Testes de compatibilidade.
-- Melhorias de desempenho.
-- Correções no código.
-- Documentação.
-- Análise técnica dos sistemas do jogo.
-
-Antes de enviar alterações, procure manter o foco na estabilidade, compatibilidade e organização do projeto.
-
-## Aviso legal
-
-Este é um projeto independente, comunitário e exclusivamente educacional.
-
-**Não somos afiliados, patrocinados, autorizados ou oficialmente associados à Sony Interactive Entertainment ou à Santa Monica Studio.**
-
-
-
-O projeto não distribui arquivos proprietários do jogo.
-
-O usuário é inteiramente responsável por possuir legalmente os arquivos utilizados e respeitar os direitos autorais aplicáveis.
-
-O uso do software é por conta e risco do usuário. Não há garantia de funcionamento, compatibilidade, estabilidade ou desempenho.
-
-
----
-
-<p align="center">
-
-**GOD OF WAR: GHOST OF SPARTA — PC RECOMPILATION**
-
-*Um projeto independente de pesquisa, desenvolvimento e preservação técnica.*
-
-</p>
+O desempenho pode variar significativamente conforme o processador, a GPU, os drivers e o estado atual da recompil
