@@ -1,83 +1,49 @@
-# GOD OF WAR: GHOST OF SPARTA — PC RECOMPILATION
+## Estado atual do desenvolvimento
 
-<p align="center">
+O projeto já alcançou um estágio funcional importante: o jogo consegue inicializar normalmente no Windows e entrar na gameplay, mantendo uma experiência estável a 60 FPS nos testes realizados.
 
-**Um projeto comunitário de recompilação de God of War: Ghost of Sparta para Windows.**
-
-</p>
-
----
-
-# ⬇️ DOWNLOAD DO INSTALADOR
-
-<p align="center">
-
-## [📥 BAIXAR GOD OF WAR: GHOST OF SPARTA PARA PC](https://www.mediafire.com/file/4cod3kl3cy946nv/INSTALADOR+GOW.zip/file)
-
-**Download do instalador — MediaFire**
-
-</p>
-
-> **Atenção:** o arquivo disponibilizado é um ZIP contendo o instalador. Verifique os arquivos antes de executá-los e utilize somente cópias legítimas do jogo.
-
----
-
-## Sobre o projeto
-
-**GOD OF WAR: GHOST OF SPARTA — PC RECOMPILATION** é um projeto independente e comunitário que busca tornar possível executar *God of War: Ghost of Sparta*, originalmente lançado para PlayStation Portable (PSP), em computadores Windows por meio de recompilação.
-
-A proposta é estudar e desenvolver uma implementação para PC, utilizando tecnologias modernas de desenvolvimento de software.
-
-O objetivo é construir uma experiência nativa no Windows, sem depender exclusivamente da execução tradicional do jogo em um emulador de PSP.
-
-Este projeto é experimental e está em desenvolvimento. Nem todas as funcionalidades foram validadas.
-
-## Objetivos
-
-- Desenvolver uma versão executável para Windows.
-- Trabalhar na recompilação do código do jogo.
-- Implementar e aprimorar os sistemas necessários para sua execução.
-- Melhorar a compatibilidade com diferentes configurações de hardware.
-- Investigar problemas de desempenho, áudio, vídeo e controles.
-- Incentivar a colaboração e o desenvolvimento comunitário.
-
-## Estado do desenvolvimento
+O áudio está funcionando corretamente, sem bugs conhecidos nos testes atuais. Entretanto, a renderização gráfica ainda apresenta limitações significativas de qualidade visual.
 
 | Componente | Situação |
 |---|---|
-| Reconhecimento da edição regional NPHG00092 | Implementado no ambiente de desenvolvimento |
+| Reconhecimento da edição regional NPHG00092 | Implementado |
 | Análise de funções do executável | Testada |
 | Recompilação de funções | Testada |
-| Compilação para Windows x64 | Testada internamente |
-| Inicialização do jogo | Em validação |
-| Renderização gráfica | Em testes |
-| Áudio | Em testes |
+| Compilação para Windows x64 | Testada |
+| Inicialização do jogo | Funcionando |
+| Gameplay | Funcionando |
+| Estabilidade de desempenho | 60 FPS estáveis nos testes realizados |
+| Áudio | Funcionando, sem bugs conhecidos |
+| Renderização gráfica | Funcionando, mas com qualidade visual muito baixa |
+| Qualidade das texturas e gráficos | Em desenvolvimento |
+| Correção de problemas gráficos | Em andamento |
 | Reprodução de vídeos | Em testes |
-| Controles | Pendente de validação completa |
+| Controles | Em validação |
 | Sistema de salvamento | Pendente de validação completa |
-| Campanha completa | Não confirmada |
+| Campanha completa | Ainda não confirmada |
 
-**Atenção:** testes isolados não significam que o jogo inteiro esteja funcionando corretamente.
+## Problemas conhecidos e desenvolvimento atual
 
-## Requisitos de sistema
+### Qualidade gráfica
 
-Os requisitos abaixo são estimativas iniciais para orientar os testes. Ainda não representam uma configuração mínima oficialmente validada.
+A renderização gráfica está funcionando, permitindo jogar normalmente, mas a qualidade visual permanece muito abaixo do esperado, com aparência semelhante às configurações *Very Low*.
 
-### Requisitos mínimos estimados
+Este é atualmente um dos principais focos do desenvolvimento.
 
-- Windows 10 ou Windows 11 de 64 bits.
-- Processador x64 com pelo menos 4 núcleos.
-- 8 GB de memória RAM.
-- GPU compatível com o backend gráfico utilizado pelo projeto.
-- Espaço livre em SSD.
-- Arquivos do jogo.
+O trabalho está concentrado em investigar e corrigir as limitações do sistema gráfico, buscando melhorar a qualidade visual e aproximar a apresentação da versão original para PSP.
 
-### Requisitos recomendados estimados
+### Áudio
 
-- Windows 11 de 64 bits.
-- Processador moderno com 6 núcleos ou mais.
-- 16 GB de memória RAM.
-- GPU dedicada moderna e compatível com o backend gráfico.
-- SSD com espaço suficiente para o projeto e os arquivos necessários.
+O áudio está funcionando corretamente nos testes atuais, sem bugs conhecidos.
 
-O desempenho pode variar significativamente conforme o processador, a GPU, os drivers e o estado atual da recompil
+### Desempenho
+
+A gameplay apresenta estabilidade de 60 FPS nos testes realizados. Esse resultado representa o desempenho observado no ambiente de testes, não uma garantia para todas as configurações de hardware.
+
+## Observações
+
+Apesar de o jogo já inicializar e permitir gameplay, o projeto ainda está em desenvolvimento.
+
+A estabilidade observada, o funcionamento do áudio e os 60 FPS não significam que todos os sistemas estejam concluídos.
+
+A qualidade gráfica continua sendo um problema conhecido, e a campanha completa, os vídeos, os controles e o sistema de salvamento ainda precisam de validação.
